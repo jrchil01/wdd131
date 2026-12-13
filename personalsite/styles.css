@@ -1,0 +1,28 @@
+#guess-who-board{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin: auto;
+}
+
+img{
+    width: 90%;
+    padding: 5%;
+}
+p{
+    text-align: center;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+}
+
+@media (min-width: 800px){
+    #guess-who-board{
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        max-width: 80%;
+    }
+
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Who</title>
+    <meta name="author" content="Jennie Childers">
+    <meta name="description" content="Guess Who game">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <script src="personalsite.js" defer></script>
+</head>
+<body>
+    <h1>Guess Who</h1>
+    <div id="guess-who-board">
+        
+    </div>
+    <p>Select an attibute to eliminate or choose a name to guess</p>
+
+    <label for="type">Type</label>
+    <select id="type" name="type">
+        <option value="">Choose One</option>
+        <option value="hair">Hair Color</option>
+        <option value="eyes">Eye Color</option>
+        <option value="gender">Gender</option>
+        <option value="name">Name</option>
+    </select>
+
+    <div id="hairContainer" hidden>
+        <label for="hair">Hair Color</label>
+        <select id="hair" name="hair">
+            <option value="">Choose One</option>
+            <option value="brown">Brown</option>
+            <option value="black">Black</option>
+            <option value="red">Red</option>
+            <option value="blond">Blond</option>
+        </select>
+    </div>
+
+    <div id="eyeContainer" hidden>
+        <label for="eyes">Eye Color</label>
+        <select id="eyes" name="eyes">
+            <option value="">Choose One</option>
+            <option value="brown">Brown</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+        </select>
+    </div>
+    
+    <div id="genderContainer" hidden>
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+            <option value="">Choose One</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+    </div>
+
+    <div id="nameContainer" hidden>
+        <label for="name">Name</label>
+        <select id="name" name="name">
+            <option value="">Choose One</option>
+            <option value="Abigail">Abigail</option>
+            <option value="Beatrice">Beatrice</option>
+            <option value="Charlotte">Charlotte</option>
+            <option value="Darla">Darla</option>
+            <option value="Erika">Erika</option>
+            <option value="Frances">Frances</option>
+            <option value="Georgia">Georgia</option>
+            <option value="Harriet">Harriet</option>
+            <option value="Ivy">Ivy</option>
+            <option value="Karly">Karly</option>
+            <option value="Lulu">Lulu</option>
+            <option value="Abram">Abram</option>
+            <option value="Benjamin">Benjamin</option>
+            <option value="Charlie">Charlie</option>
+            <option value="David">David</option>
+            <option value="Evan">Evan</option>
+            <option value="Franklin">Franklin</option>
+            <option value="Gus">Gus</option>
+            <option value="Hugh">Hugh</option>
+            <option value="Irving">Irving</option>
+            <option value="James">James</option>
+            <option value="Kris">Kris</option>
+            <option value="Luke">Luke</option>
+        </select>
+    </div>
+
+    <button id="guess">Guess</button>
+    <button id="start">Start Game</button>
+</body>
+</html>
