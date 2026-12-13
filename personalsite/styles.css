@@ -3,11 +3,12 @@
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
     margin: auto;
+    justify-items: center;
 }
 
 img{
-    width: 90%;
-    padding: 5%;
+    width: 100px;
+    padding: 10px;
 }
 p{
     text-align: center;
