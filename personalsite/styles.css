@@ -19,6 +19,10 @@ h1{
     text-align: center;
 }
 
+body{
+    background-color: burlywood;
+}
+
 @media (min-width: 800px){
     #guess-who-board{
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -26,4 +30,7 @@ h1{
         max-width: 80%;
     }
 
+    img{
+        width: 150px;
+    }
 }
