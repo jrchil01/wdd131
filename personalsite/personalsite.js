@@ -243,6 +243,7 @@ const nameContainer = document.querySelector("#nameContainer");
 let answer = -1;
 document.querySelector('#start').addEventListener("click", function(){
     answer = Math.floor(Math.random() * 25);
+    document.getElementById("startText").innerHTML = "Select an attibute to eliminate or choose a name to guess";
 });
 
 function updateAttribute() {
@@ -279,6 +280,10 @@ function updateAttribute() {
 type.addEventListener("change", updateAttribute);
 updateAttribute();
 
+
+//I'll be honest, I think I bit off more than I can chew and I can't figure out how to change any of the names to red or 
+//the image to a lower opacity when a person gets eliminated. I also couldn't quite figure out how if I was filtering
+//the correct people during the game when nothing seemed to be happening when I tried guessing. 
 function wrongGuess(num){
     guessPeople[num].name = '<span style="color:red">' + guessPeople[num].name + '</span>';
 }
